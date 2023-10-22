@@ -1,4 +1,4 @@
-# Hi, this is the literature research page 👋
+# This is the literature research page 📑
 
 ## Concept
 
