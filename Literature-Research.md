@@ -1,9 +1,5 @@
 # This is the literature research page 📑
 
-## Concept
-
-The concept of our prototype revolves around a concept of Pool memories emerges as a transformative solution to reevaluate, share, and preserve cherished memories that mutuals can reminisce together through a location-aware platform.  The design opportunity that our team retrieved from research paper revolves on _Place-based Memory and Media_, attaching people’s memories collectively to places using different kind of media.
-
 This page consists of:
 * Design Implications obtained from literature review
 * How might we questions
