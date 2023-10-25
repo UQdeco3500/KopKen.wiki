@@ -13,7 +13,7 @@ On week 8, we brainstormed our mitigation plan, as seen on the whiteboard below:
 
 From this activity, we can identify the key issues and strategies as follows:
 1. Issue: Inappropriate artefacts being shared with unrelated users.
-Mitigation Strategy: Allow users to selectively choose which artifacts to share and with whom.
+>Mitigation Strategy: Allow users to selectively choose which artifacts to share and with whom.
 
 2. Issue: Artifacts being shared beyond the intended user group.
 Mitigation Strategy: Implement a notification system that alerts users when their artifacts are captured via screenshots and subsequently shared with unauthorized parties.
