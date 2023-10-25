@@ -5,14 +5,14 @@
 
 ## Ethical Disclaimer Template
 To assess ethical concerns that rise from the usage of our product, we have utilized the [Ethical Disclaimer Template](https://www.ethicsfordesigners.com/tools-1/ethical-disclaimer) as follows:
-![image](https://github.com/UQdeco3500/KopKen/assets/71297383/c44102e0-0ecc-4ca0-924b-8ec3427fcf47)
+![image](https://github.com/UQdeco3500/KopKen/assets/71297383/bfb629f7-b0a4-4220-b07f-c25bbd523e2b)
 
 ## Mitigation Strategy
 On week 8, we brainstormed our mitigation plan, as seen on the whiteboard below:
 ![whiteboard](https://github.com/UQdeco3500/KopKen/assets/71297383/39334d83-10fc-46c4-a9cc-59e7205ef016)
 
 From this activity, we can identify the key issues and strategies as follows:
-1. Issue: Inappropriate artefacts being shared with unrelated users.
+1. Issue: Inappropriate artefacts being shared with unrelated users. </b>
 Mitigation Strategy: Allow users to selectively choose which artifacts to share and with whom.
 
 2. Issue: Artifacts being shared beyond the intended user group.
