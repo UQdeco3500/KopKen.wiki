@@ -16,16 +16,16 @@ From this activity, we can identify the key issues and strategies as follows:
 >Mitigation Strategy: Allow users to selectively choose which artifacts to share and with whom.
 
 2. Issue: Artifacts being shared beyond the intended user group.
-Mitigation Strategy: Implement a notification system that alerts users when their artifacts are captured via screenshots and subsequently shared with unauthorized parties.
+>Mitigation Strategy: Implement a notification system that alerts users when their artifacts are captured via screenshots and subsequently shared with unauthorized parties.
 
 3. Issue: Real-time location sharing misuse potentially leading to stalking.
-Mitigation Strategy: Enable users to safeguard themselves by providing an option to activate "ghost mode," which turns off real-time location sharing.
+>Mitigation Strategy: Enable users to safeguard themselves by providing an option to activate "ghost mode," which turns off real-time location sharing.
 
 4. Issue: Ensuring user privacy and data protection.
-Mitigation Strategy: Storing all artifacts locally rather than on a backend server to ensure that users have complete control over their data, obtaining informed consent for memory sharing through user agreements.
+>Mitigation Strategy: Storing all artifacts locally rather than on a backend server to ensure that users have complete control over their data, obtaining informed consent for memory sharing through user agreements.
 
 5. Issue: Defining memory ownership and control over access.
-Mitigation Strategy: Clearly define user ownership of shared memories and the right to control who can access and recreate them.
+>Mitigation Strategy: Clearly define user ownership of shared memories and the right to control who can access and recreate them.
 
 6. Issue: Allowing users to manage shared memories and data.
-Mitigation Strategy: Provide users with the ability to delete their shared memories and data and establish clear data retention and deletion policies.
+>Mitigation Strategy: Provide users with the ability to delete their shared memories and data and establish clear data retention and deletion policies.
