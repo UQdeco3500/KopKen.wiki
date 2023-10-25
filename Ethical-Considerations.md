@@ -12,7 +12,7 @@ On week 8, we brainstormed our mitigation plan, as seen on the whiteboard below:
 ![whiteboard](https://github.com/UQdeco3500/KopKen/assets/71297383/39334d83-10fc-46c4-a9cc-59e7205ef016)
 
 From this activity, we can identify the key issues and strategies as follows:
-1. Issue: Inappropriate artefacts being shared with unrelated users. </b>
+1. Issue: Inappropriate artefacts being shared with unrelated users.
 Mitigation Strategy: Allow users to selectively choose which artifacts to share and with whom.
 
 2. Issue: Artifacts being shared beyond the intended user group.
