@@ -14,8 +14,9 @@ Briefly, there are four columns in our matrix, each attributed to the risk, like
 * Likelihood refers to the probability or chance of a specific risk event or issue occurring. It assesses how often or how likely it is for the risk to materialize. 
 * Impact relates to the extent of the consequences or effects that would result if a risk event were to happen. It evaluates the severity or significance of the outcome. 
 * Risk rating is a numerical or qualitative assessment of the overall risk associated with a specific issue or risk event. It is determined by combining the likelihood and impact assessments. Various methods can be used to calculate risk ratings, but one common approach is to multiply the likelihood rating by the impact rating. A high risk rating indicates a more critical risk that requires immediate attention, while a low risk rating suggests a less urgent concern.
+
 | Issue                                                  | Likelihood   | Impact    | Risk Rating |
-|--------------------------------------------------------|--------------|-----------|-------------|
+| -------------------------------------------------------- | ------------ | --------- | ----------- |
 | Defining memory ownership and control over access      | Medium       | Medium    | Medium      |
 |                                                        |              |           |             |
 | Real-time location sharing misuse                      | Low          | High      | Medium      |
