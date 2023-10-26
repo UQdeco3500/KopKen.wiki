@@ -1,4 +1,4 @@
-#This page consists of:
+# This page consists of:
 * Snapchat
 * BeReal
 * Apple Photos
