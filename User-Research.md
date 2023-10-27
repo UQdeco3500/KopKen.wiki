@@ -24,7 +24,8 @@ In the next phase, we implemented the probe study, which required participants t
 
 ### Cultural probe results
 ![image](https://github.com/UQdeco3500/KopKen/assets/86359999/67489cf4-2fa4-4b3d-809c-1e791860566b)
-`TODO: SUMMARIZE THE RESULT` 
+The key findings of the cultural probe is as follows:
+* Memories that potential users identify as nostalgic are memories of special locations/occasions in their life 
 
 ## Workshop: Using existing applications
 Done by: Anastasia Audi, Kevin Kurniawan
