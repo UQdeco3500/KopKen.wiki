@@ -19,7 +19,8 @@ The user flow of our recreation feature is as follow:
 ### Erase Artefact
 The development team have integrate the removal action of all artefacts in the application. This feature is to help users remove unwanted artefact to be saved in that location album. Or remove artefact they share with unwanted mutuals. 
 
-<img src="https://github.com/UQdeco3500/KopKen/assets/56216332/1bb53550-0c5c-4b92-9955-c8712154742c" height: "160" width: "90" />
+![Clear](https://github.com/UQdeco3500/KopKen/assets/56216332/dbc05ad3-af26-4f98-ae63-3282ced962d2)
+
 
 * Use case scenario: Remove an artefact and/or erase all artefacts
 
