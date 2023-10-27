@@ -35,4 +35,5 @@ To improve the user experience of our social mobile application, we came up with
 
 
 2. Widget 
+
 ![image](https://github.com/UQdeco3500/KopKen/assets/86359999/65b3236c-494d-4050-a829-571fabcfc49e)
