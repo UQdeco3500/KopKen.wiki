@@ -40,7 +40,7 @@ This research method involve a group of students in every testing phase, where i
 4. Data collection: observe their interaction with the applications and each other, interview them with questions 
 
 ### Workshop results
-![image]'(https://github.com/UQ deco3500/KopKen/assets/86359999/3435d569-962e-4be2-843f-448f839fc4bf)
+![image](https://github.com/UQ deco3500/KopKen/assets/86359999/3435d569-962e-4be2-843f-448f839fc4bf)
 
 The workshop and observation concluded with some key findings regarding location and artefacts. For location, it was found that frequently visited places don't always trigger reminiscing as they may lack significant personal memories. However, revisiting a location after a while can elicit past memories and stimulate conversations. Users record memories through videos and physical artefacts like lanyards or photo booth strips, often using these to reminisce. The Apple's photos location feature aids users in recalling where a photo was taken, enhancing memory recall. The 'Find My' feature is utilized for safety, not for tracking friends' current locations.
 
@@ -60,4 +60,9 @@ We crafted eleven open ended questions, hoping to collect enough data to constru
 
 ### User Interview Results
 ![image](https://github.com/UQdeco3500/KopKen/assets/86359999/2c1f8952-d566-4ba0-add7-7befef1f7142)
-`TODO: SUMMARIZE USER INTERVIEW RESULTS`
+The key findings from the user interview we conducted is as follows:
+* Users are compelled to capture memories that invoke strong emotions/interests/
+* Methods used to capture memories are photos, physical albums, songs, videos, journals, social media) 
+* Issues tha users face during capturing their memories are storage issues, quality of the camera and trying to capture the right moment. In addition, users also think that trying to capture memories take them away from actually enjoying the memories.
+* Users categorize their memories by timelines and labels such as ‘Nature’ ‘Cats’ ‘Me’. Another user also classify it by places they’ve visited.
+* Users only share their memories to people that they trust
