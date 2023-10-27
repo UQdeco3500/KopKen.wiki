@@ -1,4 +1,4 @@
-# This is the user testing page ❇️
+# This is the user testing & evaluation page ❇️
 
 This page consists of:
 * Prototype testing plan
@@ -22,6 +22,11 @@ Below is the UI design of the prototype that will be given to the user after tra
 ![image](https://github.com/UQdeco3500/KopKen/assets/86359999/3cf1e8db-f331-4221-9cdc-2a549884813f)
 
 ### Testing Scenarios
+Both of our user scenarios are relevant to the following design opportunities:
+* (O1) Incorporate the ability to associate memories with people, places or events.
+* (O2) Incorporate movement or mobility to preserve memory.
+* (O3) Artefact should serve as a catalyst for conversing about memories.
+
 1. Reminisce on shared artifact with mutuals that is on the same location
 <img width="1105" alt="Screenshot 2023-10-22 at 22 05 05" src="https://github.com/UQdeco3500/KopKen/assets/86359999/41960239-f597-4f91-8f99-be0154f0f195">
 
