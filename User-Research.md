@@ -39,7 +39,7 @@ This research method involve a group of students in every testing phase, where i
 4. Data collection: observe their interaction with the applications and each other, interview them with questions 
 
 ### Workshop results
-![image](https://github.com/UQ deco3500/KopKen/assets/86359999/3435d569-962e-4be2-843f-448f839fc4bf)
+![image](https://github.com/UQdeco3500/KopKen/assets/86359999/3435d569-962e-4be2-843f-448f839fc4bf)
 
 The workshop and observation concluded with some key findings regarding location and artefacts. For location, it was found that frequently visited places don't always trigger reminiscing as they may lack significant personal memories. However, revisiting a location after a while can elicit past memories and stimulate conversations. Users record memories through videos and physical artefacts like lanyards or photo booth strips, often using these to reminisce. The Apple's photos location feature aids users in recalling where a photo was taken, enhancing memory recall. The 'Find My' feature is utilized for safety, not for tracking friends' current locations.
 
