@@ -25,7 +25,10 @@ In the next phase, we implemented the probe study, which required participants t
 ### Cultural probe results
 ![image](https://github.com/UQdeco3500/KopKen/assets/86359999/67489cf4-2fa4-4b3d-809c-1e791860566b)
 The key findings of the cultural probe is as follows:
-* Memories that potential users identify as nostalgic are memories of special locations/occasions in their life 
+* Memories that potential users identify as nostalgic are memories of special locations and occasions, funny stories, grief, past routines and long term friendships where inside jokes act as the trigger.
+* The specific categories where nostalgia is more prevalent include, family and close relationships, places and geographical landmarks, and academic and professional life, foods, and past experiences
+* Common triggers for nostalgia include things such as inside jokes, locations of special events and even being in a similar situation or place, but having a different emotional response can cause a nostalgia to trigger.
+* Users commonly share their nostalgic memories within their social group by revisiting locations, sharing on social media, sharing stories over a meal, prompts about past memories and looking at photos.
 
 ## Workshop: Using existing applications
 Done by: Anastasia Audi, Kevin Kurniawan
@@ -37,7 +40,7 @@ This research method involve a group of students in every testing phase, where i
 4. Data collection: observe their interaction with the applications and each other, interview them with questions 
 
 ### Workshop results
-![image](https://github.com/UQdeco3500/KopKen/assets/86359999/3435d569-962e-4be2-843f-448f839fc4bf)
+![image]'(https://github.com/UQ deco3500/KopKen/assets/86359999/3435d569-962e-4be2-843f-448f839fc4bf)
 
 The workshop and observation concluded with some key findings regarding location and artefacts. For location, it was found that frequently visited places don't always trigger reminiscing as they may lack significant personal memories. However, revisiting a location after a while can elicit past memories and stimulate conversations. Users record memories through videos and physical artefacts like lanyards or photo booth strips, often using these to reminisce. The Apple's photos location feature aids users in recalling where a photo was taken, enhancing memory recall. The 'Find My' feature is utilized for safety, not for tracking friends' current locations.
 
