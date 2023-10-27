@@ -19,6 +19,8 @@ The user flow of our recreation feature is as follow:
 ### Erase Artefact
 The development team have integrate the removal action of all artefacts in the application. This feature is to help users remove unwanted artefact to be saved in that location album. Or remove artefact they share with unwanted mutuals. 
 
+![IMG_C2B13B2A1774-1](https://github.com/UQdeco3500/KopKen/assets/56216332/1bb53550-0c5c-4b92-9955-c8712154742c)
+
 * Use case scenario: Remove an artefact and/or erase all artefacts
 
 * Hypothesis of removing artefact: Removing unwanted photos enhances users' privacy and security. If users have sensitive or personal images they no longer wish to keep, deleting them ensures that these photos are not accidentally shared or accessed by others.
