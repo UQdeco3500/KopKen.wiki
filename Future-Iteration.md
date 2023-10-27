@@ -7,7 +7,7 @@ This page consists of:
 
 ## User testing second Iteration
 ### Recreation Feature
-The development team have integrate the recreation feature on our application, where users can recreate a photo where overlay of the intended photo is placed on the camera providing a guideline to take similar photo. The design opportunity this feature may cover is (O5) Recreating Memories to Accumulate Meaning. 
+The development team have integrate the recreation feature on our application, where users can recreate a photo where overlay of the intended photo is placed on the camera providing a guideline to take similar photo. User can also delete all artefacts from the Dashboard. The design opportunity this feature may cover are (O4) "Design ought to facilitate the recognition of contrasts among memories and recreating Memories to Accumulate Meaning" and (O5) "Let the user have control over the artefacts".
 
 The user flow of our recreation feature is as follow:
 ![image](https://github.com/UQdeco3500/KopKen/assets/86359999/fab92ad0-6c2f-41eb-a5ee-142fe33970cd)
