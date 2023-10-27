@@ -1,5 +1,4 @@
 # This is the user research page 👥
-`Week: `
 
 This page consists of the methods we use to conduct our user research, which are:
 * Cultural Probe: diary study
