@@ -1,5 +1,3 @@
-# This is the design prototype page 
-
 # First Iteration of Prototype
 ![First Initial Prototype](https://github.com/UQdeco3500/KopKen/assets/89576331/5687ec67-2a9a-4758-a52c-7de31f14ccb0)
 The first prototype was made to show the concept of our product in the first stage. During this stage of prototyping, we haven't done any data gathering from user interview, Cultural Probe, and Workshop. Thus, this is our first iteration of how we'd want to our prototype to look like.
