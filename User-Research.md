@@ -63,6 +63,6 @@ We crafted eleven open ended questions, hoping to collect enough data to constru
 The key findings from the user interview we conducted is as follows:
 * Users are compelled to capture memories that invoke strong emotions/interests/
 * Methods used to capture memories are photos, physical albums, songs, videos, journals, social media) 
-* Issues tha users face during capturing their memories are storage issues, quality of the camera and trying to capture the right moment. In addition, users also think that trying to capture memories take them away from actually enjoying the memories.
+* Issues that users face during capturing their memories are storage issues, quality of the camera and trying to capture the right moment. In addition, users also think that trying to capture memories take them away from actually enjoying the memories.
 * Users categorize their memories by timelines and labels such as ‘Nature’ ‘Cats’ ‘Me’. Another user also classify it by places they’ve visited.
 * Users only share their memories to people that they trust
