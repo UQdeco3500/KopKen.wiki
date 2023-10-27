@@ -4,7 +4,7 @@ The first prototype was made to show the concept of our product in the first sta
 
 
 # Second Iteration of the Prototype
-For the second iteration of the prototype, we have crafted it based on the data gathered. In this prototype, we focuses on implementing the core feature of the app, which is the location-aware aspect. This is done by recognising other users nearby. Furthermore, we also created the feature to share memories based on the user. Lastly, the most important one is that we also implemented the ghost mode and discovery mode to give user the options to be seen by other users and being invisible. 
+For the second iteration of the prototype, we have crafted it based on the data gathered. In this prototype, we focuses on implementing the core feature of the app, which is the location-aware and context-aware aspect. This is done by recognising other users nearby. Furthermore, we also created the feature to filter memories based on nearby users and location. Lastly, the most important one is that we also implemented the ghost mode and discovery mode to give user the options to be seen by other users and being invisible. 
 ![Home Page](https://github.com/UQdeco3500/KopKen/assets/89576331/a608d9fa-9ee4-4eaa-83ae-4b2abac60622)
 
 
