@@ -18,10 +18,10 @@ The last prototype is the continuation of the previous prototype. In this iterat
 The current state of the functional prototype includes the following features:
 1. It detects the user's location using GPS (DO-1, DO-2, DO-3).
 2. It identifies the user's nearby mutuals using the local network and Bluetooth LE (DO-1, DO-2, DO-3).
-3. It filters the user's captured photo artifacts based on their location and nearby mutuals (DO-1, DO-2, DO-3).
+3. It filters the user's captured photo artefacts based on their location and nearby mutuals (DO-1, DO-2, DO-3).
 4. It can capture a photo and save it to the device's storage with contextual information, such as the user's location and companions when the photo was taken (DO-1, DO-2).
 5. It can recreate a photo by providing an overlay of the selected photo that the user wants to recreate, guiding them to take a similar photo. (DO-4)
-6. It offers the option to erase all captured photo artifacts, giving the user control over their photos. (DO-5)
+6. It offers the option to erase all captured photo artefacts, giving the user control over their photos. (DO-5)
 
 ![Functional Prototype Screens](https://github.com/UQdeco3500/KopKen/assets/56216332/9bf01a2b-2d46-4144-838b-2e79a96b8f50)
 
