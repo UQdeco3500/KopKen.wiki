@@ -1,8 +1,17 @@
 # This is the Prototype Plan page 🎯
 
 This page consist of:
+* Design opportunities based off literature research
 * `Week 8` Prototype Brainstorm
 * `Week 9` Prototype Plan
+
+## Design Opportunities
+To start off our prototype planning, in brief, we focus on several design opportunities found in 10 papers:
+1. (O1) Incorporate the ability to associate memories with people, places or events.
+2. (O2) Incorporate movement or mobility to preserve memory.
+3. (O3) Artefact should serve as a catalyst for conversing about memories.
+4. (O4) Design ought to facilitate the recognition of contrasts among memories.
+5. (O5) Let the user have control over the artefacts.
 
 ## Week 8 - Prototype Brainstorm
 
